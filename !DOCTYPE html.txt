@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EZD Klaviermusik</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 50px; background: #fdfdfd; }
+    h1 { color: #3366cc; }
+    p { font-size: 1.2em; }
+    .section { margin: 40px 0; }
+    a.button { display: inline-block; margin: 10px; padding: 10px 20px; background: #3366cc; color: white; text-decoration: none; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h1>EZD Klaviermusik</h1>
+  <p>Herzlich Willkommen! Ich bin Pianist und biete Klavierunterricht sowie musikalische Auftritte an.</p>
+
+  <div class="section">
+    <h2>Über mich</h2>
+    <p>Mein Name ist [Dein Name]. Musik ist meine Leidenschaft, und ich möchte sie mit anderen teilen.</p>
+  </div>
+
+  <div class="section">
+    <h2>Angebote</h2>
+    <ul>
+      <li>Individueller Klavierunterricht</li>
+      <li>Begleitung von Veranstaltungen</li>
+      <li>Musikprojekte & Auftritte</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Kontakt</h2>
+    <p>Email: <a href="mailto:deinname@email.de">deinname@email.de</a></p>
+  </div>
+
+  <div class="section">
+    <a href="#kontakt" class="button">Kontaktieren</a>
+  </div>
+</body>
+</html>
